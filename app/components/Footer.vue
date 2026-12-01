@@ -84,7 +84,7 @@
             <span class="flex items-center gap-1.5">
               <span>Developed by</span>
               <a 
-                href="https://ionstack.vercel.app/" 
+                href="https://ionstack.my.id/" 
                 target="_blank"
                 rel="noopener noreferrer"
                 class="font-semibold text-primary hover:text-primary/80 transition-colors"
