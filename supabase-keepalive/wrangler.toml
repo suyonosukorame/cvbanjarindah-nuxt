@@ -1,0 +1,8 @@
+name = "cvbanjarindah-supabase-keepalive"
+main = "src/index.ts"
+compatibility_date = "2026-12-04"
+workers_dev = false
+
+[triggers]
+# Two daily requests, staggered with the GitHub Actions schedule.
+crons = ["0 0,12 * * *"]
