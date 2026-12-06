@@ -2,10 +2,10 @@
 
 Pengunjung situs tetap menjadi sumber aktivitas alami melalui pencatatan halaman yang sudah ada di `app/composables/usePageTracking.ts`. Dua jadwal tambahan melakukan query baca kecil ke `page_visits` agar tetap ada aktivitas ketika situs sepi:
 
-- Cloudflare Worker: setiap hari pukul 00:00 dan 12:00 UTC.
-- GitHub Actions: setiap hari pukul 06:00 dan 18:00 UTC.
+- Cloudflare Worker: setiap 5 hari (tanggal 1, 6, 11, 16, 21, 26, 31) pukul 00:00 UTC.
+- GitHub Actions: setiap 5 hari (tanggal 1, 6, 11, 16, 21, 26, 31) pukul 06:00 UTC.
 
-Jadwal memakai UTC. Dalam zona Asia/Singapore (UTC+8), jadwalnya adalah 02:00 (GitHub), 08:00 (Cloudflare), 14:00 (GitHub), dan 20:00 (Cloudflare).
+Jadwal memakai UTC. Dalam zona Asia/Singapore (UTC+8), jadwalnya adalah pukul 08:00 (Cloudflare) dan 14:00 (GitHub) setiap 5 hari.
 
 Supabase Free menilai aktivitas proyek, tetapi request terjadwal tidak menjamin proyek pasti tidak dijeda. Supabase menyebut beberapa request database pengguna per hari biasanya cukup. Paket berbayar adalah pilihan untuk menghindari jeda karena inaktivitas.
 

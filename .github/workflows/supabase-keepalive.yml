@@ -2,8 +2,8 @@ name: Supabase keepalive
 
 on:
   schedule:
-    # Staggered 6 hours from the Cloudflare Worker (00:00 and 12:00 UTC).
-    - cron: '0 6,18 * * *'
+    # Every 5 days at 06:00 UTC (14:00 WITA), staggered 6 hours from Cloudflare Worker (00:00 UTC).
+    - cron: '0 6 */5 * *'
   workflow_dispatch:
 
 permissions:
